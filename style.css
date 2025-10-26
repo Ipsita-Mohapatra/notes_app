@@ -1,0 +1,120 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background: linear-gradient(135deg, #f9e8a6, #fceabb);
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 30px;
+}
+
+/* Container */
+.container {
+  width: 90%;
+  max-width: 800px;
+  background: #fffef2;
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+}
+
+/* Title */
+.container h1 {
+  display: flex;
+  align-items: center;
+  font-size: 2rem;
+  color: #333;
+  margin-bottom: 20px;
+}
+
+.container h1 img {
+  width: 40px;
+  height: 40px;
+  margin-right: 10px;
+}
+
+/* Create Button */
+.btn {
+  display: flex;
+  align-items: center;
+  background: #fdd835;
+  border: none;
+  border-radius: 10px;
+  padding: 10px 15px;
+  cursor: pointer;
+  font-size: 1rem;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.btn img {
+  width: 25px;
+  height: 25px;
+  margin-right: 10px;
+}
+
+.btn:hover {
+  background: #ffeb3b;
+  transform: scale(1.05);
+}
+
+/* Notes Container */
+.notes-container {
+  margin-top: 20px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+/* Individual Note Box */
+.input-box {
+  position: relative;
+  width: 200px;
+  min-height: 150px;
+  background: #fff3b0;
+  border-radius: 10px;
+  padding: 10px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.15);
+  outline: none;
+  overflow-y: auto;
+  word-wrap: break-word;
+  transition: 0.3s;
+}
+
+.input-box:focus {
+  background: #fff6c2;
+}
+
+/* Delete Icon */
+.input-box img {
+  background-image: url("delete.png");
+  position: absolute;
+  width: 22px;
+  height: 22px;
+  bottom: 10px;
+  right: 10px;
+  cursor: pointer;
+  opacity: 0.8;
+  transition: 0.3s;
+}
+
+.input-box img:hover {
+  opacity: 1;
+  transform: scale(1.1);
+}
+
+/* Scrollbar Customization */
+.input-box::-webkit-scrollbar {
+  width: 6px;
+}
+.input-box::-webkit-scrollbar-thumb {
+  background-color: #d1b000;
+  border-radius: 5px;
+}
